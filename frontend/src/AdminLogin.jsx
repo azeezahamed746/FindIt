@@ -13,8 +13,8 @@ function AdminLogin() {
     e.preventDefault();
 
     // Demo admin credentials
-    const adminEmail = "admin@findit.demo";
-    const adminPassword = "FindItAdmin@123";
+    const adminEmail = "admin@gmail.com";
+    const adminPassword = "admin@123";
 
     if (
       email.trim().toLowerCase() === adminEmail &&
